@@ -4,6 +4,8 @@
 
 # SouthForge Labs — Brand Assets
 
+[![CI](https://github.com/SouthForgeLabs/brand-assets/actions/workflows/ci.yml/badge.svg)](https://github.com/SouthForgeLabs/brand-assets/actions/workflows/ci.yml)
+
 Official brand assets and visual identity guidelines for **SouthForge Labs**.
 
 > *Built in the South. Made for the world.*
