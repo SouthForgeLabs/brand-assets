@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" role="img" aria-labelledby="t">
+  <title id="t">SouthForge Labs</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#0a1628" stroke="url(#g)" stroke-width="4"/>
+  <path d="M30 52h52c0 10 8 16 18 16v6H82l-6 10h8v8H44v-8h8l-6-10H30z" fill="url(#g)"/>
+  <g fill="#e0f7fb">
+    <circle cx="64" cy="26" r="3.2"/><circle cx="52" cy="36" r="2.4"/>
+    <circle cx="76" cy="36" r="2.4"/><circle cx="64" cy="42" r="2"/>
+  </g>
+  <text x="148" y="74" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" fill="#e6f1ff">South<tspan fill="url(#g)">Forge</tspan></text>
+  <text x="150" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="600" letter-spacing="6" fill="#7dd3fc">LABS</text>
+</svg>
